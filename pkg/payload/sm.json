@@ -1,0 +1,18 @@
+{
+ "ops": [
+  {
+   "set": {
+    "xpath": "//service[@name='jcitv']/@autorun",
+    "value": "no",
+    "reason": "no TV hardware on this unit; nothing depends on jcitv and its clients only call it async"
+   }
+  },
+  {
+   "set": {
+    "xpath": "//service[@name='jcitv']/@reset_board",
+    "value": "no",
+    "reason": "jcitv is off; it must never reset the board"
+   }
+  }
+ ]
+}
